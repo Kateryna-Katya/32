@@ -1,8 +1,3 @@
-/**
- * PROJECT: twelve-feb-three
- * VERSION: 1.0.0 (Stable)
- * FEATURES: GSAP Deep Animation, 3D Interactive Card, Stable Form, Instant Accordion
- */
 
 "use strict";
 
